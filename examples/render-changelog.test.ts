@@ -1,4 +1,4 @@
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it } from 'vite-plus/test';
 import english from '../CHANGELOG.md?raw';
 import chinese from '../docs/changelog.zh-CN.md?raw';
 import { renderChangelog } from './render-changelog';
