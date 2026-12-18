@@ -41,7 +41,6 @@
     "typescript": "^6.0.3",
     "vite": "catalog:",
     "vite-plus": "catalog:",
-    "vitest": "catalog:",
     "vue-tsc": "^3.3.14"
   },
   "publishConfig": {
